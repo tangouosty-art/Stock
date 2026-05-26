@@ -1,0 +1,8 @@
+/config.php
+/.env
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+/wamp/
+/logs/
